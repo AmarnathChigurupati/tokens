@@ -3,14 +3,14 @@ import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/u
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { Button } from "@/components/ui/button";
 import { Search, Info, ExternalLink, ChevronRight, X } from "lucide-react";
-import metamaskLogo from "@assets/metamask.png"; // Assuming icons exist or will be added
-import walletConnectLogo from "@assets/walletconnect.png";
-import coinbaseLogo from "@assets/coinbase.png";
-import trustWalletLogo from "@assets/trustwallet.png";
-import rainbowLogo from "@assets/rainbow.png";
-import bitgetLogo from "@assets/bitget.png";
-import okxLogo from "@assets/okx.png";
-import qrSample from "@assets/image_1767357832995.png";
+import metamaskLogo from "@/assets/metamask.png";
+import walletConnectLogo from "@/assets/walletconnect.png";
+import coinbaseLogo from "@/assets/coinbase.png";
+import trustWalletLogo from "@/assets/trustwallet.png";
+import rainbowLogo from "@/assets/rainbow.png";
+import bitgetLogo from "@/assets/bitget.png";
+import okxLogo from "@/assets/okx.png";
+import qrSample from "@/assets/qr-metamask.png";
 
 interface MultiWalletModalProps {
   open: boolean;
