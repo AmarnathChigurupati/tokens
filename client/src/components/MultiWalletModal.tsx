@@ -167,7 +167,7 @@ export function MultiWalletModal({ open, onOpenChange, onConnect }: MultiWalletM
 
               <div className="flex flex-col items-center gap-4 w-full pt-4">
                 <Button className="w-full max-w-[200px] bg-blue-600 hover:bg-blue-700 font-bold rounded-xl">Get a Wallet</Button>
-                <Button variant="link" className="text-blue-500 text-xs font-bold">Learn More</Button>
+                <Button variant="ghost" className="text-blue-500 text-xs font-bold hover:bg-transparent">Learn More</Button>
               </div>
             </div>
           )}
