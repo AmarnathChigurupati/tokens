@@ -123,6 +123,22 @@ export function MultiWalletModal({ open, onOpenChange, onConnect }: MultiWalletM
                 <Button size="sm" className="bg-[#2a2a2a] hover:bg-[#3a3a3a] text-xs h-7 px-3">GET</Button>
               </div>
             </div>
+          ) : selectedWallet ? (
+            <div className="flex flex-col items-center animate-in fade-in zoom-in duration-300 max-w-[320px]">
+              <h3 className="text-xl font-bold mb-6">Scan with your Wallet</h3>
+              <div className="bg-white p-4 rounded-2xl mb-6">
+                <img src={qrSample} alt="WalletConnect QR" className="w-48 h-48" />
+              </div>
+              <div className="text-center space-y-4">
+                <p className="text-sm font-semibold text-white">It is a WalletConnect QR code</p>
+                <p className="text-xs text-white/60 leading-relaxed">
+                  It allows you to link your {WALLETS.recommended.find(w => w.id === selectedWallet)?.name || WALLETS.other.find(w => w.id === selectedWallet)?.name || 'wallet'} mobile app to the website you’re visiting on desktop
+                </p>
+                <p className="text-xs text-white/40 leading-relaxed italic">
+                  It does NOT contain your private keys or funds
+                </p>
+              </div>
+            </div>
           ) : (
             <div className="flex flex-col items-center text-center space-y-8">
               <h3 className="text-xl font-bold">What is a Wallet?</h3>
