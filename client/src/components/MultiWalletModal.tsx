@@ -22,7 +22,6 @@ const WALLETS = {
   recommended: [
     { name: "MetaMask", icon: metamaskLogo, id: "metamask" },
     { name: "WalletConnect", icon: walletConnectLogo, id: "walletconnect" },
-    { name: "Browser Wallet", icon: null, id: "browser" },
     { name: "Coinbase Wallet", icon: coinbaseLogo, id: "coinbase" },
   ],
   other: [
