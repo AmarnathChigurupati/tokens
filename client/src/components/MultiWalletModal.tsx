@@ -122,6 +122,23 @@ export function MultiWalletModal({ open, onOpenChange, onConnect }: MultiWalletM
                 <span className="text-sm text-white/60">Don't have MetaMask?</span>
                 <Button size="sm" className="bg-[#2a2a2a] hover:bg-[#3a3a3a] text-xs h-7 px-3">GET</Button>
               </div>
+              <div className="mt-8 p-3 rounded-lg bg-white/5 border border-white/10 text-left w-full max-w-[280px]">
+                <h4 className="text-[10px] font-bold text-blue-400 uppercase tracking-widest mb-2">High-Level Architecture</h4>
+                <div className="space-y-3">
+                  <div className="flex gap-2">
+                    <span className="text-[10px] bg-blue-500/20 text-blue-400 h-4 w-4 rounded flex items-center justify-center shrink-0">1</span>
+                    <p className="text-[10px] text-white/60"><span className="text-white font-medium">Frontend:</span> Receives proof from wallet & forwards to server.</p>
+                  </div>
+                  <div className="flex gap-2">
+                    <span className="text-[10px] bg-blue-500/20 text-blue-400 h-4 w-4 rounded flex items-center justify-center shrink-0">2</span>
+                    <p className="text-[10px] text-white/60"><span className="text-white font-medium">Wallet:</span> Creates secure signature without sharing private keys.</p>
+                  </div>
+                  <div className="flex gap-2">
+                    <span className="text-[10px] bg-blue-500/20 text-blue-400 h-4 w-4 rounded flex items-center justify-center shrink-0">3</span>
+                    <p className="text-[10px] text-white/60"><span className="text-white font-medium">Backend:</span> Verifies signature and creates your login session.</p>
+                  </div>
+                </div>
+              </div>
             </div>
           ) : selectedWallet ? (
             <div className="flex flex-col items-center animate-in fade-in zoom-in duration-300 max-w-[320px]">
@@ -137,6 +154,23 @@ export function MultiWalletModal({ open, onOpenChange, onConnect }: MultiWalletM
                 <p className="text-xs text-white/40 leading-relaxed italic">
                   It does NOT contain your private keys or funds
                 </p>
+                <div className="mt-6 p-3 rounded-lg bg-white/5 border border-white/10 text-left">
+                  <h4 className="text-[10px] font-bold text-blue-400 uppercase tracking-widest mb-2">High-Level Architecture</h4>
+                  <div className="space-y-3">
+                    <div className="flex gap-2">
+                      <span className="text-[10px] bg-blue-500/20 text-blue-400 h-4 w-4 rounded flex items-center justify-center shrink-0">1</span>
+                      <p className="text-[10px] text-white/60"><span className="text-white font-medium">Frontend:</span> Receives proof from wallet & forwards to server.</p>
+                    </div>
+                    <div className="flex gap-2">
+                      <span className="text-[10px] bg-blue-500/20 text-blue-400 h-4 w-4 rounded flex items-center justify-center shrink-0">2</span>
+                      <p className="text-[10px] text-white/60"><span className="text-white font-medium">Wallet:</span> Creates secure signature without sharing private keys.</p>
+                    </div>
+                    <div className="flex gap-2">
+                      <span className="text-[10px] bg-blue-500/20 text-blue-400 h-4 w-4 rounded flex items-center justify-center shrink-0">3</span>
+                      <p className="text-[10px] text-white/60"><span className="text-white font-medium">Backend:</span> Verifies signature and creates your login session.</p>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           ) : (
