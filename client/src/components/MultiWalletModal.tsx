@@ -7,7 +7,6 @@ import metamaskLogo from "@/assets/metamask.png";
 import walletConnectLogo from "@/assets/walletconnect.png";
 import coinbaseLogo from "@/assets/coinbase.png";
 import trustWalletLogo from "@/assets/trustwallet.png";
-import rainbowLogo from "@/assets/rainbow.png";
 import bitgetLogo from "@/assets/bitget.png";
 import okxLogo from "@/assets/okx.png";
 import qrSample from "@/assets/qr-metamask.png";
@@ -131,7 +130,7 @@ export function MultiWalletModal({ open, onOpenChange, onConnect }: MultiWalletM
               <div className="space-y-6 text-left max-w-[280px]">
                 <div className="flex gap-4">
                   <div className="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center shrink-0">
-                    <img src={rainbowLogo} className="w-6 h-6" />
+                    <img src={coinbaseLogo} className="w-6 h-6" />
                   </div>
                   <div>
                     <h4 className="font-bold text-sm mb-1">A Home for your Digital Assets</h4>
@@ -141,7 +140,7 @@ export function MultiWalletModal({ open, onOpenChange, onConnect }: MultiWalletM
 
                 <div className="flex gap-4">
                   <div className="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center shrink-0">
-                    <img src={bitgetLogo} className="w-6 h-6" />
+                    <img src={trustWalletLogo} className="w-6 h-6" />
                   </div>
                   <div>
                     <h4 className="font-bold text-sm mb-1">A New Way to Log In</h4>
