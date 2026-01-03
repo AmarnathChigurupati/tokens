@@ -26,7 +26,6 @@ const WALLETS = {
   ],
   other: [
     { name: "Trust Wallet", icon: trustWalletLogo, id: "trust" },
-    { name: "Rainbow", icon: rainbowLogo, id: "rainbow" },
     { name: "Bitget Wallet", icon: bitgetLogo, id: "bitget" },
     { name: "OKX Wallet", icon: okxLogo, id: "okx" },
   ]
